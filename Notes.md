@@ -24,7 +24,7 @@
 - class
 - function overloading
 - operator overloading
-- inheritance
+- [Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 - constructor (runs before main) / destructor
 - more keywords
 
