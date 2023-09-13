@@ -38,7 +38,7 @@ func(b) // calls base class vfunc
 func(d) // calls derived class vfunc
 ```
 
-- no matter how many times base class is derived it is still virtual
+- no matter how many times base class is derived it is still a virtual function that can be redefined in the derived class
 
 ```
 class derived1; public base
@@ -55,11 +55,11 @@ public:
 ```
 
 # hierarchical
-- if base class virtual function is not overridden by the derived class then the derived class calls the base class vfunc
+- if base class virtual function is not overridden by the derived class then the derived class calls the base class virtual function
 
 # pure virtual function
-- to make sure derived class override the virtual function then you make it pure
-- if you do not redefine in derived class then you will get compiler error
+- to make sure derived class override the virtual function then you make it a pure virtual function
+- if you do not redefine the pure virtual function in the derived class then you will get compiler error
 - a base class that has a pure virtual function is said to be an abstract class
 - abstract classes support run-time polymorphism
 
@@ -68,14 +68,14 @@ public:
 - virtual function, abstract class, and run-time polymorphism approach
 - from general to specific design
 - can be used in libraries
-- provide the general design and leave it up to the derived  function to specify implementation
+- provide the general design and redefined in the derived class to the specify implementation
 
 # early and late binding
 ## early binding refers to events happening at compile time
 - speed feature
 ## late binding refers to function calls that are not resolved until run-time
 - this is virtual function
-- flexibility feature
+- flexibility feature but may cost speed
 
 # Example Code Output
 
