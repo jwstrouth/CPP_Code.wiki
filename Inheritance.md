@@ -118,6 +118,6 @@ class derived3: public derived1, public, public derived2{};
 ```
 - only one copy of base class
 
-# Output from example
+# Example code output
 
 ![Screenshot from 2023-09-13 15-03-13](https://github.com/jwstrouth/CPP_Code/assets/31066967/58dc65a5-789b-49fa-a75e-3e2936aa7b06)
