@@ -35,7 +35,7 @@ base b;
 derived d;
 
 func(b) // calls base class vfunc
-func(d) // calls derived call vfunc
+func(d) // calls derived class vfunc
 ```
 
 - no matter how many times base class is derived it is still virtual
