@@ -76,3 +76,7 @@ public:
 ## late binding refers to function calls that are not resolved until run-time
 - this is virtual function
 - flexibility feature
+
+# Example Code Output
+
+![Screenshot from 2023-09-13 10-30-55](https://github.com/jwstrouth/CPP_Code/assets/31066967/474ea575-41a6-4e8d-8109-04321b335e79)
