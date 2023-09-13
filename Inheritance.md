@@ -83,6 +83,11 @@ derived-constructor(arg-list): base-contructor1(arg-lst)
    // body
 };
 ```
+Warning: You will need to pass derive class constructor parameter to bass class or you will get a compile error.
+
+```
+derived(int val) : base(i) {}
+```
 
 # granting access
 - using statement
