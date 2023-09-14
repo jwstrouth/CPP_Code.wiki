@@ -186,3 +186,7 @@ B::B()
 
 # assign one object to another if of the same type
 - the object data on the right is copied into the object on the left
+
+# Example Code Output
+
+![Screenshot from 2023-09-14 08-57-53](https://github.com/jwstrouth/CPP_Code/assets/31066967/c634da56-880a-4977-8fa3-28256fb26f7a)
