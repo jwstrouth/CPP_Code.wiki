@@ -6,7 +6,7 @@ Welcome to the CPP_Code wiki!
 
 [Classes and Objects](https://github.com/jwstrouth/CPP_Code/wiki/Classes-and-Objects)
 
-[arrays, pointers, references, and dynamic allocation](https://github.com/jwstrouth/CPP_Code/wiki/arrays,-pointers,-references,-and-dynamic-allocation)
+[Arrays, pointers, references, and dynamic allocation](https://github.com/jwstrouth/CPP_Code/wiki/arrays,-pointers,-references,-and-dynamic-allocation)
 
 [C++ Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 
