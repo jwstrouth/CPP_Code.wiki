@@ -139,6 +139,13 @@ int A1::geti()
 - when the class object goes out of existence then the destructor is called
 - for example, if this is done on the stack then the constructor is called at the point it is defined and the destrcutor is called when the stack is exited (exit function)
 - global object's constructors execute before the main() is called
+- you can add copy constructor if you need addition coding, for example, objects passed by value
+```
+class A
+{
+   A(const A &a){}
+}
+```
 
 # scope resolution operator
 - the operator is ::
@@ -152,9 +159,26 @@ void f()
 }
 ```
 # the class has a this point that can access all data and function members
+```
+class B
+{
+   int i;
+public:
+   void show(){ cout << i << "\n"; }
+   B();
+};
+
+B *pB = 0;
+
+B::B()
+{
+   pB = this;
+}
+```
 
 # pass object by value
 - a copy of the object is made as it is passed to the function
+- the copy constructor will show the objects construction happening
 
 # return object from function
 - a temporary object is created that holds the return value
