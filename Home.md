@@ -2,7 +2,7 @@ Welcome to the CPP_Code wiki!
 
 # C++ Notes
 
-[General Notes](https://github.com/jwstrouth/CPP_Code/wiki/Notes)
+[General Notes](https://github.com/jwstrouth/CPP_Code/wiki/General-Notes)
 
 [Classes and Objects](https://github.com/jwstrouth/CPP_Code/wiki/Classes-and-Objects)
 
