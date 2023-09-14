@@ -56,8 +56,7 @@ int sum(myclass x)
 ```
 
 # forward declaration
-- if a class is used in another class before it is defined then you can make it forward declared
-- the friend class and all functions have  access to all private data in other class 
+- if a class is used in another class before it is defined then you can make it forward declared 
 ```
 class C1; // forward declaration
 
@@ -70,6 +69,7 @@ public:
 
 # friend class
 - one class can be a friend of another class
+- the friend class and all functions have  access to all private data in other class
 ```
 class Max
 {
@@ -151,6 +151,7 @@ void f()
    ::i; //global i
 }
 ```
+# the class has a this point that can access all data and function members
 
 # pass object by value
 - a copy of the object is made as it is passed to the function
