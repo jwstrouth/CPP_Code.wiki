@@ -18,7 +18,7 @@ ob[2].show()
 
 # pointer to objects
 - use -> operator to access object
-- you assign pointer to object if class types are compatible, like abstract class
+- you assign pointer to object if class types are compatible, like abstract class or base class
 
 # this pointer
 - the implicit pointer to the object to access functions
