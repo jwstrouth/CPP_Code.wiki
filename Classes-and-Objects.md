@@ -185,7 +185,7 @@ B::B()
 - after it has been returned then the temporary copy is destroyed
 
 # assign one object to another if of the same type
-- the object data on the right is copied into the object on the left
+- the object data on the lwft is copied into the object on the right
 
 # Example Code Output
 
