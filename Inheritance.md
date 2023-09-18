@@ -100,6 +100,21 @@ public:
    base::j; // make j public to derived class (deprecated for new code)
 };
 ```
+- using statement will be needed if overloading base class function
+```
+class base
+{
+public:
+   int show(int x){};
+};
+
+class derived: public base
+{
+public:
+   using base::show;
+   void show(){}
+}
+```
 
 # virtual base class
 - if inheriting from 2 derived classes that inherit from one base class
