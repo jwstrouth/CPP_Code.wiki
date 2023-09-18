@@ -65,12 +65,28 @@ public:
 };
 ```
 
-# constructor and destructor called question
+# constructor and destructor
 - base class construct called first followed by derived class constructor
 - base derived  destructor called first followed by base class destructor
 - multiple inheritance follows same pattern
 - first base class called first and then second base class called upon construction
 - derived class destructor called first followed by second base class and finally first base class
+- constructor initializer list
+```
+class X
+{
+    int a, b, i, j;
+public:
+    const int& r;
+    X(int i)
+      : r(a) // initializes X::r to refer to X::a
+      , b{i} // initializes X::b to the value of the parameter i
+      , i(i) // initializes X::i to the value of the parameter i
+      , j(this->i) // initializes X::j to the value of X::i
+    {}
+};
+```
+
 
 # passing parameters to base class
 
