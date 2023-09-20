@@ -8,6 +8,8 @@ Welcome to the CPP_Code wiki!
 
 [Arrays, pointers, references, and dynamic allocation](https://github.com/jwstrouth/CPP_Code/wiki/arrays,-pointers,-references,-and-dynamic-allocation)
 
+[Function Overloading, Copy Constructor, and Default Argument](https://github.com/jwstrouth/CPP_Code/wiki/Function-Overloading,-Copy-Constructor,-and-Default-Argument)
+
 [C++ Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 
 [C++ Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
