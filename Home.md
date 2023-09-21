@@ -10,6 +10,8 @@ Welcome to the CPP_Code wiki!
 
 [Function Overloading, Copy Constructor, and Default Argument](https://github.com/jwstrouth/CPP_Code/wiki/Function-Overloading,-Copy-Constructor,-and-Default-Argument)
 
+[Overload Operator](https://github.com/jwstrouth/CPP_Code/wiki/Overload-Operator)
+
 [C++ Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 
 [C++ Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
