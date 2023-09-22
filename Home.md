@@ -12,9 +12,9 @@ Welcome to the CPP_Code wiki!
 
 [Overload Operator](https://github.com/jwstrouth/CPP_Code/wiki/Overload-Operator)
 
-[C++ Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
+[Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 
-[C++ Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
+[Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
 
 [Templates](https://github.com/jwstrouth/CPP_Code/wiki/Templates)
 
