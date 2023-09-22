@@ -16,6 +16,8 @@ Welcome to the CPP_Code wiki!
 
 [C++ Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
 
+[Templates](https://github.com/jwstrouth/CPP_Code/wiki/Templates)
+
 ## References
 
 C++: The Complete Reference by Herb Schildt
