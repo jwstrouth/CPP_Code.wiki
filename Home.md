@@ -20,6 +20,8 @@ Welcome to the CPP_Code wiki!
 
 [Templates](https://github.com/jwstrouth/CPP_Code/wiki/Templates)
 
+[Smart Pointer](https://github.com/jwstrouth/CPP_Code/wiki/Smart-Pointer)
+
 ## References
 
 C++: The Complete Reference by Herbert Schildt
