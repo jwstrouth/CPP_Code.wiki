@@ -14,6 +14,8 @@ Welcome to the CPP_Code wiki!
 
 [Inheritance](https://github.com/jwstrouth/CPP_Code/wiki/Inheritance)
 
+[STL Map and Multimap](https://github.com/jwstrouth/CPP_Code/wiki/STL-Map-and-Multimap)
+
 [Polymophism](https://github.com/jwstrouth/CPP_Code/wiki/Polymophism)
 
 [Templates](https://github.com/jwstrouth/CPP_Code/wiki/Templates)
