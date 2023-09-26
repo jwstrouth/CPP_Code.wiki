@@ -22,4 +22,5 @@ Welcome to the CPP_Code wiki!
 
 ## References
 
-C++: The Complete Reference by Herb Schildt
+C++: The Complete Reference by Herbert Schildt
+STL Programming from the Ground Up by Herbert Schildt
