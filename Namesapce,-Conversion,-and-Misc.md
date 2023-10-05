@@ -48,7 +48,7 @@ do
 {
 	Count::Counter ob;
 	int i = ob.Run();
-} while(i < Count::uppaerbound);
+} while(i < Count::upperbound);
 ```
 
 # using keyword
@@ -68,7 +68,7 @@ do
 {
 	Counter ob;
 	int i = ob.Run();
-} while(i < uppaerbound);
+} while(i < upperbound);
 ```
 
 # Unnamed Namespaces
