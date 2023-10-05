@@ -22,6 +22,8 @@ Welcome to the CPP_Code wiki!
 
 [Smart Pointer](https://github.com/jwstrouth/CPP_Code/wiki/Smart-Pointer)
 
+[Namespace, Conversion, and Misc](https://github.com/jwstrouth/CPP_Code/wiki/Namesapce,-Conversion,-and-Misc)
+
 ## References
 
 C++: The Complete Reference by Herbert Schildt
